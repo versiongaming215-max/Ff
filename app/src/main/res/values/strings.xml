@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">FF Headshot</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_code">Code</string>
+    <string name="action_randomize">Randomize</string>
+    <string name="action_export">Export PNG</string>
+    <string name="action_share">Share</string>
+    <string name="action_pick_photo">Pick Photo</string>
+    <string name="action_copy_code">Copy Code</string>
+    <string name="action_apply_preset">Use Preset</string>
+    <string name="export_success">Saved 1024×1024 PNG to Pictures/FFHeadshot</string>
+    <string name="export_failed">Could not save headshot image.</string>
+    <string name="code_copied">Kotlin renderer code copied to clipboard</string>
+    <string name="gamer_tag_hint">e.g. [FF] VIPER</string>
+    <string name="clan_subtitle_hint">e.g. HEROIC • S42</string>
+</resources>

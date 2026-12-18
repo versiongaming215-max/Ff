@@ -1,0 +1,6 @@
+{
+  "name": "FF Headshot",
+  "description": "Tactical esports headshot avatar generator with live Canvas rendering, custom crosshairs, neon frames, photo framing, PNG export, and ready-to-copy Kotlin code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
